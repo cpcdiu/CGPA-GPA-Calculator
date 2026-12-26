@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DIU GPA &amp; CGPA Calculator</string>
+    <string name="splash_tagline">Calculate. Save. Track your progress.</string>
+
+    <string name="title_dashboard">Home</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_more">More</string>
+    <string name="more_tools">More tools</string>
+    <string name="title_gpa_calculator">GPA Calculator</string>
+    <string name="title_add_course">Add Course</string>
+    <string name="title_edit_course">Edit Course</string>
+    <string name="title_semesters">Semesters</string>
+    <string name="title_semester_details">Semester Details</string>
+    <string name="title_cgpa">CGPA</string>
+    <string name="title_grading">Grading System</string>
+
+    <string name="label_gpa">Semester GPA</string>
+    <string name="label_cgpa">Overall CGPA</string>
+    <string name="label_semester">Semester</string>
+    <string name="label_courses">Courses</string>
+    <string name="label_course_name">Course name</string>
+    <string name="label_credits">Credit hours</string>
+    <string name="label_grade">Obtained grade</string>
+    <string name="label_semester_name">Semester name (e.g. Spring 2026)</string>
+    <string name="label_marks">Marks</string>
+    <string name="label_letter">Grade</string>
+    <string name="label_point">Point</string>
+
+    <string name="total_credits_value">Total credits: %1$s</string>
+    <string name="completed_credits_value">Completed credits: %1$s</string>
+    <string name="attempted_credits_value">Credits counted in CGPA: %1$s</string>
+    <string name="course_info">%1$s credits  •  %2$s</string>
+    <string name="course_grade_info">%1$s (%2$s)</string>
+    <string name="course_gpa_info">GPA %1$s</string>
+    <string name="semester_info">Courses: %1$d  •  Credits: %2$s</string>
+    <string name="created_on">Created on %1$s</string>
+    <string name="grade_option_hint">Select a grade to see its grade point</string>
+    <string name="grade_option_format">%1$s (%2$s)</string>
+    <string name="saved_gpa_option">Saved GPA (%1$s)</string>
+
+    <string name="new_semester">New semester</string>
+    <string name="edit_semester">Edit semester</string>
+    <string name="add_course">Add course</string>
+    <string name="manage_courses">Add or edit courses</string>
+    <string name="save">Save</string>
+    <string name="save_course">Save course</string>
+    <string name="cancel">Cancel</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Delete</string>
+    <string name="reset">Reset</string>
+    <string name="reset_semester">Reset semester courses</string>
+    <string name="delete_semester">Delete semester</string>
+    <string name="clear_all">Clear all data</string>
+
+    <string name="delete_course_title">Delete course?</string>
+    <string name="delete_course_message">This course will be removed from the semester.</string>
+    <string name="reset_semester_title">Reset semester?</string>
+    <string name="reset_semester_message">All courses in this semester will be deleted. The semester itself is kept.</string>
+    <string name="delete_semester_title">Delete semester?</string>
+    <string name="delete_semester_message">The semester and all its courses will be permanently deleted.</string>
+    <string name="clear_all_title">Clear all data?</string>
+    <string name="clear_all_message">Every semester and course will be permanently deleted.</string>
+
+    <string name="no_semester_yet">No semester yet</string>
+    <string name="empty_semesters">No semesters yet.\nTap “New semester” to start.</string>
+    <string name="empty_courses">No courses yet.\nAdd a course to see your GPA.</string>
+
+    <string name="error_semester_name">Enter a semester name</string>
+    <string name="error_course_name">Course name cannot be empty</string>
+    <string name="error_credits">Enter a number above 0 and up to 20</string>
+    <string name="error_grade">Select a grade</string>
+
+    <string name="retake_note">DIU counts only the latest attempt of a repeated course. If you retook a course, keep only the latest entry.</string>
+    <string name="grading_note">GPA and CGPA = Σ(Credit × Grade Point) ÷ Σ(Credit). Grading rules can change, so confirm them with DIU.</string>
+</resources>

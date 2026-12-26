@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<incidents format="6" by="lint 8.7.3" type="partial_results">
+    <map id="UnsafeIntentLaunch">
+            <map id="unprotected">
+                <entry
+                    name="com.example.diugpacalculator.activities.SplashActivity"
+                    boolean="true"/>
+            </map>
+    </map>
+    <map id="UnusedResources">
+        <location id="R.string.label_courses"
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/strings.xml"
+            line="18"
+            column="13"
+            startOffset="823"
+            endLine="18"
+            endColumn="33"
+            endOffset="843"/>
+        <entry
+            name="model"
+            string="attr[selectableItemBackgroundBorderless(R),actionBarSize(R)],color[primary_container(U),on_primary(U),error(U),primary_dark(U),background(U),text_primary(U),primary(U),secondary(U),accent(U),card_background(U),text_secondary(U),outline(U)],dimen[screen_padding(U),spacing(U),card_padding(U),card_radius(U)],drawable[bg_badge(U),ic_add(U),ic_delete(U),ic_edit(U),ic_launcher_foreground(U),ic_list(U),ic_school(U)],id[layoutCourseName(U),inputCourseName(U),layoutCourseCode(U),inputCourseCode(U),layoutCredits(U),inputCredits(U),layoutGrade(U),dropdownGrade(U),textGradePoint(U),buttonSaveCourse(U),textCgpa(U),textCompletedCredits(U),textAttemptedCredits(U),textNoSemester(U),recyclerSemesters(U),buttonNewSemester(U),layoutSemesterContent(U),dropdownSemester(U),textGpa(U),textCredits(U),buttonAddCourse(U),textNoCourses(U),recyclerCourses(U),buttonResetSemester(U),layoutGradeRows(U),cardGpa(U),textDashboardGpa(U),textDashboardGpaLabel(U),cardCgpa(U),textDashboardCgpa(U),textDashboardCgpaLabel(U),buttonGpa(U),buttonSemesters(U),buttonCgpa(U),buttonGrading(U),textName(U),textDate(U),buttonManageCourses(U),buttonRename(U),buttonReset(U),buttonDeleteSemester(U),layoutSemesterName(U),inputSemesterName(U),textCourseName(U),textCourseInfo(U),textGrade(U),layoutActions(U),buttonEdit(U),buttonDelete(U),textMarks(U),textLetter(U),textPoint(U),textSemesterName(U),textSemesterInfo(U),textSemesterGpa(U),toolbar(U),action_clear_all(U)],layout[activity_add_edit_course(U),view_toolbar(U),activity_cgpa(U),activity_gpa_calculator(U),activity_grading_system(U),activity_main(U),activity_semester_details(U),activity_semester_list(U),activity_splash(U),dialog_semester(U),item_course(U),item_dropdown(U),item_grade_row(U),item_semester(U)],menu[menu_main(U)],mipmap[ic_launcher(U)],string[app_name(U),title_dashboard(U),title_gpa_calculator(U),title_add_course(U),title_semesters(U),title_semester_details(U),title_cgpa(U),title_grading(U),label_course_name(U),label_course_code(U),label_credits(U),label_grade(U),grade_point_empty(U),save_course(U),label_cgpa(U),retake_note(U),empty_semesters(U),new_semester(U),label_semester(U),label_gpa(U),add_course(U),empty_courses(U),reset_semester(U),label_marks(U),label_letter(U),label_point(U),grading_note(U),manage_courses(U),edit_semester(U),delete_semester(U),splash_tagline(U),label_semester_name(U),edit(U),delete(U),clear_all(U),title_edit_course(U),label_courses(D),total_credits_value(U),completed_credits_value(U),attempted_credits_value(U),course_info(U),semester_info(U),created_on(U),grade_point_value(U),save(U),cancel(U),reset(U),delete_course_title(U),delete_course_message(U),reset_semester_title(U),reset_semester_message(U),delete_semester_title(U),delete_semester_message(U),clear_all_title(U),clear_all_message(U),no_semester_yet(U),error_semester_name(U),error_course_name(U),error_course_code(U),error_credits(U),error_grade(U)],style[Theme_DIUGpa(U),Widget_Material3_TextInputLayout_OutlinedBox_ExposedDropdownMenu(R),Text_Title(U),Widget_DIUGpa_Card(U),Text_BigNumber(U),Text_Secondary(U),Text_Empty(U),Widget_Material3_Button_OutlinedButton(R),Widget_Material3_Button_TextButton(R),Theme_Material3_Light_NoActionBar(R),ThemeOverlay_DIUGpa_Dialog(U),ThemeOverlay_Material3_MaterialAlertDialog(R),Widget_Material3_CardView_Elevated(R),TextAppearance_Material3_TitleMedium(R),TextAppearance_Material3_BodyMedium(R),TextAppearance_Material3_DisplayMedium(R)];12^2,13^3,14^4,15^5,16^3,17^3,18^3,52^53^e^6a^6b^f^6c^6d^a0^6e^a1^6f,53^6^1^7,54^53^e^a2^10^70^a1^a3^a4^f^71^72^a5,55^53^e^73^5^13^a6^72^a5^74^f^a0^a2^10^75^a1^a3^a4^76^77^78^4^a7,56^53^e^a2^10^79^a1^7a^7b^f^7c^a4,57^53^e^a2^10^75^a1^a3^a4^f^70^64^13^66^17^68^18^69^5^a6,58^53^e^a2^10^a1^a4^a3^f^7d^15^7e^5^a6^77^a5^78^4^a7^7f,59^53^e^73^13^72^a5^f,5a^6^18^62^7^80^a4,5b^81,5c^f^a2^10^a1^a4^12^7^0^82^15^83^14,5d^7,5e^a4^a1,5f^f^a2^10^a1^a4^5,60^84,61^8^16,9f^a8^8^3^2^7^9^a^6^b^c^d^4^a9,a1^ac^7,a2^ab^b^11,a3^ae^5,a4^ad^c,a5^a4,a9^aa^5;;;"/>
+    </map>
+
+</incidents>

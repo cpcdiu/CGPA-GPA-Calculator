@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent">#26C6DA</color>
+    <color name="background">#F0FDFA</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="error">#EF4444</color>
+    <color name="on_primary">#06323D</color>
+    <color name="outline">#94A3B8</color>
+    <color name="primary">#00BFA6</color>
+    <color name="primary_container">#CCFBF1</color>
+    <color name="primary_dark">#00796B</color>
+    <color name="secondary">#00D9C0</color>
+    <color name="text_primary">#164E63</color>
+    <color name="text_secondary">#64748B</color>
+    <dimen name="card_padding">16dp</dimen>
+    <dimen name="card_radius">20dp</dimen>
+    <dimen name="screen_padding">16dp</dimen>
+    <dimen name="spacing">12dp</dimen>
+    <string name="add_course">Add course</string>
+    <string name="app_name">DIU GPA &amp; CGPA Calculator</string>
+    <string name="attempted_credits_value">Credits counted in CGPA: %1$s</string>
+    <string name="cancel">Cancel</string>
+    <string name="clear_all">Clear all data</string>
+    <string name="clear_all_message">Every semester and course will be permanently deleted.</string>
+    <string name="clear_all_title">Clear all data?</string>
+    <string name="completed_credits_value">Completed credits: %1$s</string>
+    <string name="course_gpa_info">GPA %1$s</string>
+    <string name="course_grade_info">%1$s (%2$s)</string>
+    <string name="course_info">%1$s credits  •  %2$s</string>
+    <string name="created_on">Created on %1$s</string>
+    <string name="delete">Delete</string>
+    <string name="delete_course_message">This course will be removed from the semester.</string>
+    <string name="delete_course_title">Delete course?</string>
+    <string name="delete_semester">Delete semester</string>
+    <string name="delete_semester_message">The semester and all its courses will be permanently deleted.</string>
+    <string name="delete_semester_title">Delete semester?</string>
+    <string name="edit">Edit</string>
+    <string name="edit_semester">Edit semester</string>
+    <string name="empty_courses">No courses yet.\nAdd a course to see your GPA.</string>
+    <string name="empty_semesters">No semesters yet.\nTap “New semester” to start.</string>
+    <string name="error_course_name">Course name cannot be empty</string>
+    <string name="error_credits">Enter a number above 0 and up to 20</string>
+    <string name="error_grade">Select a grade</string>
+    <string name="error_semester_name">Enter a semester name</string>
+    <string name="grade_option_format">%1$s (%2$s)</string>
+    <string name="grade_option_hint">Select a grade to see its grade point</string>
+    <string name="grading_note">GPA and CGPA = Σ(Credit × Grade Point) ÷ Σ(Credit). Grading rules can change, so confirm them with DIU.</string>
+    <string name="label_cgpa">Overall CGPA</string>
+    <string name="label_course_name">Course name</string>
+    <string name="label_courses">Courses</string>
+    <string name="label_credits">Credit hours</string>
+    <string name="label_gpa">Semester GPA</string>
+    <string name="label_grade">Obtained grade</string>
+    <string name="label_letter">Grade</string>
+    <string name="label_marks">Marks</string>
+    <string name="label_point">Point</string>
+    <string name="label_semester">Semester</string>
+    <string name="label_semester_name">Semester name (e.g. Spring 2026)</string>
+    <string name="manage_courses">Add or edit courses</string>
+    <string name="more_tools">More tools</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_more">More</string>
+    <string name="new_semester">New semester</string>
+    <string name="no_semester_yet">No semester yet</string>
+    <string name="reset">Reset</string>
+    <string name="reset_semester">Reset semester courses</string>
+    <string name="reset_semester_message">All courses in this semester will be deleted. The semester itself is kept.</string>
+    <string name="reset_semester_title">Reset semester?</string>
+    <string name="retake_note">DIU counts only the latest attempt of a repeated course. If you retook a course, keep only the latest entry.</string>
+    <string name="save">Save</string>
+    <string name="save_course">Save course</string>
+    <string name="saved_gpa_option">Saved GPA (%1$s)</string>
+    <string name="semester_info">Courses: %1$d  •  Credits: %2$s</string>
+    <string name="splash_tagline">Calculate. Save. Track your progress.</string>
+    <string name="title_add_course">Add Course</string>
+    <string name="title_cgpa">CGPA</string>
+    <string name="title_dashboard">Home</string>
+    <string name="title_edit_course">Edit Course</string>
+    <string name="title_gpa_calculator">GPA Calculator</string>
+    <string name="title_grading">Grading System</string>
+    <string name="title_semester_details">Semester Details</string>
+    <string name="title_semesters">Semesters</string>
+    <string name="total_credits_value">Total credits: %1$s</string>
+    <style name="Text.BigNumber" parent="TextAppearance.Material3.DisplayMedium">
+        <item name="android:textColor">@color/primary_dark</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="Text.Empty" parent="Text.Secondary">
+        <item name="android:gravity">center</item>
+        <item name="android:padding">32dp</item>
+    </style>
+    <style name="Text.Secondary" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textColor">@color/text_secondary</item>
+    </style>
+    <style name="Text.Title" parent="TextAppearance.Material3.TitleMedium">
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="Theme.DIUGpa" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorOnPrimary">@color/on_primary</item>
+        <item name="colorPrimaryContainer">@color/primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/text_primary</item>
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="colorOnSecondary">@color/on_primary</item>
+        <item name="colorSecondaryContainer">@color/primary_container</item>
+        <item name="colorOnSecondaryContainer">@color/text_primary</item>
+        <item name="colorTertiary">@color/accent</item>
+        <item name="android:colorBackground">@color/background</item>
+        <item name="colorSurface">@color/background</item>
+        <item name="colorSurfaceContainer">@color/card_background</item>
+        <item name="colorSurfaceContainerHigh">@color/card_background</item>
+        <item name="colorSurfaceContainerHighest">@color/card_background</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorOnSurfaceVariant">@color/text_secondary</item>
+        <item name="colorOutline">@color/outline</item>
+        <item name="colorError">@color/error</item>
+        <item name="android:windowBackground">@color/background</item>
+        <item name="materialAlertDialogTheme">@style/ThemeOverlay.DIUGpa.Dialog</item>
+    </style>
+    <style name="ThemeOverlay.DIUGpa.Dialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="colorPrimary">@color/primary_dark</item>
+    </style>
+    <style name="Widget.DIUGpa.Card" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardBackgroundColor">@color/card_background</item>
+        <item name="cardCornerRadius">@dimen/card_radius</item>
+        <item name="cardElevation">2dp</item>
+    </style>
+</resources>

@@ -1,0 +1,4 @@
+com.example.diugpacalculator.test.app-androidTest-0 C:\Users\User\Desktop\DIUGPACalculator\app\build\generated\res\resValues\androidTest\debug
+com.example.diugpacalculator.test.app-mergeDebugAndroidTestResources-1 C:\Users\User\Desktop\DIUGPACalculator\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.example.diugpacalculator.test.app-mergeDebugAndroidTestResources-2 C:\Users\User\Desktop\DIUGPACalculator\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.example.diugpacalculator.test.app-debugAndroidTest-3 C:\Users\User\Desktop\DIUGPACalculator\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources

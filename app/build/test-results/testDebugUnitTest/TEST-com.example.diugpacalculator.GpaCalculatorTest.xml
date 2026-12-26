@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.diugpacalculator.GpaCalculatorTest" tests="9" skipped="0" failures="0" errors="0" timestamp="2026-12-24T22:35:59" hostname="M" time="0.005">
+  <properties/>
+  <testcase name="halfValuesRoundUp" classname="com.example.diugpacalculator.GpaCalculatorTest" time="0.003"/>
+  <testcase name="gradePointsMatchScale" classname="com.example.diugpacalculator.GpaCalculatorTest" time="0.0"/>
+  <testcase name="creditValidation" classname="com.example.diugpacalculator.GpaCalculatorTest" time="0.001"/>
+  <testcase name="semesterGpaIsCreditWeighted" classname="com.example.diugpacalculator.GpaCalculatorTest" time="0.0"/>
+  <testcase name="cgpaIsNotTheAverageOfSemesterGpas" classname="com.example.diugpacalculator.GpaCalculatorTest" time="0.001"/>
+  <testcase name="gpaValidation" classname="com.example.diugpacalculator.GpaCalculatorTest" time="0.0"/>
+  <testcase name="nullAndUnknownGradesAreInvalid" classname="com.example.diugpacalculator.GpaCalculatorTest" time="0.0"/>
+  <testcase name="emptyAndInvalidInputGiveZero" classname="com.example.diugpacalculator.GpaCalculatorTest" time="0.0"/>
+  <testcase name="failedCourseCountsInGpaButIsNotCompleted" classname="com.example.diugpacalculator.GpaCalculatorTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
